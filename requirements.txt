@@ -1,0 +1,6 @@
+python-telegram-bot==20.7
+aiohttp
+python-dotenv
+bs4
+lxml
+requests
