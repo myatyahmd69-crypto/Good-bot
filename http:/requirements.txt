@@ -1,1 +1,6 @@
-python-telegram-bot
+python-telegram-bot 
+aiohttp
+python-dotenv
+bs4
+lxml
+requests
